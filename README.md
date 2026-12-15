@@ -135,7 +135,7 @@ Contribuições são muito bem-vindas! Leia o [guia de contribuição](CONTRIBUT
 
 Encontrou uma falha de segurança? Siga a [política de segurança](SECURITY.md) em vez de abrir uma issue pública.
 
-Dúvida, ideia ou quer mostrar como você usa? Chega nas [Discussions da 085](https://github.com/085oficina/.github/discussions/3).
+Dúvida, ideia ou quer mostrar como você usa? Chega nas [Discussions da 085](https://github.com/orgs/085oficina/discussions/3).
 
 ## ☕ Apoie o projeto
 
